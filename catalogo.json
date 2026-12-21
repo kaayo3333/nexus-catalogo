@@ -1,0 +1,3501 @@
+{
+  "schema": 1,
+  "version": 1,
+  "updated": "2026-12-21",
+  "parts": [
+    {
+      "id": "cpu-ryzen-3-3200g",
+      "name": "AMD Ryzen 3 3200G",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 4,
+        "threads": 4,
+        "integratedVideo": true,
+        "memoryType": "DDR4",
+        "powerDraw": 65
+      },
+      "tier": 12,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 496.10,
+        "average": 467.48,
+        "low": 450.56,
+        "high": 506.28,
+        "quotes": 6,
+        "sellers": 6,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 496.10,
+            "low": 347.62,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-5-4500",
+      "name": "AMD Ryzen 5 4500",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 24,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-5500",
+      "name": "AMD Ryzen 5 5500",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 32,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 649.95,
+        "average": 798.55,
+        "low": 632.61,
+        "high": 951.30,
+        "quotes": 5,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 649.95,
+            "low": 599,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-5-5600",
+      "name": "AMD Ryzen 5 5600",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 40,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-5600x",
+      "name": "AMD Ryzen 5 5600X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 42,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-5600g",
+      "name": "AMD Ryzen 5 5600G",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 34,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-5600gt",
+      "name": "AMD Ryzen 5 5600GT",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 35,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-7-5700",
+      "name": "AMD Ryzen 7 5700",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 46,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1173.45,
+        "average": 1363.78,
+        "low": 1141.55,
+        "high": 1395.67,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1173.45,
+            "low": 1116.24,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-7-5700x",
+      "name": "AMD Ryzen 7 5700X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 50,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-7-5700g",
+      "name": "AMD Ryzen 7 5700G",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR4",
+        "powerDraw": 88
+      },
+      "tier": 45,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-7-5800xt",
+      "name": "AMD Ryzen 7 5800XT",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 142
+      },
+      "tier": 54,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2401.62,
+        "average": 2248.29,
+        "low": 2122.44,
+        "high": 2450.81,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2401.62,
+            "low": 1843.26,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-7-5800x3d",
+      "name": "AMD Ryzen 7 5800X3D",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 142
+      },
+      "tier": 68,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-7500f",
+      "name": "AMD Ryzen 5 7500F",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 57,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-7600",
+      "name": "AMD Ryzen 5 7600",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 58,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1657.95,
+        "average": 1662.18,
+        "low": 1613.32,
+        "high": 1708.93,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1657.95,
+            "low": 1568.69,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-5-7600x",
+      "name": "AMD Ryzen 5 7600X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 142
+      },
+      "tier": 60,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1606.26,
+        "average": 1598.82,
+        "low": 1365.92,
+        "high": 1839.16,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1606.26,
+            "low": 1223.16,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-5-8400f",
+      "name": "AMD Ryzen 5 8400F",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 48,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-8500g",
+      "name": "AMD Ryzen 5 8500G",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 46,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1575.62,
+        "average": 1478.54,
+        "low": 1411.53,
+        "high": 1681.06,
+        "quotes": 5,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1575.62,
+            "low": 911.99,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-5-8600g",
+      "name": "AMD Ryzen 5 8600G",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 50,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-5-9600x",
+      "name": "AMD Ryzen 5 9600X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 64,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2162.67,
+        "average": 2068.43,
+        "low": 1986.65,
+        "high": 2197.33,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2162.67,
+            "low": 1810.62,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-7-7700",
+      "name": "AMD Ryzen 7 7700",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 66,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-7-7700x",
+      "name": "AMD Ryzen 7 7700X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 142
+      },
+      "tier": 68,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2720.84,
+        "average": 2606.58,
+        "low": 2352.69,
+        "high": 2917.60,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2720.84,
+            "low": 1984.53,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-7-8700g",
+      "name": "AMD Ryzen 7 8700G",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 55,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2290.00,
+        "average": 2244.03,
+        "low": 2093.56,
+        "high": 2417.50,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2290.00,
+            "low": 1897.11,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-7-9700x",
+      "name": "AMD Ryzen 7 9700X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 88
+      },
+      "tier": 73,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2398.99,
+        "average": 2374.24,
+        "low": 2274.99,
+        "high": 2498.24,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2398.99,
+            "low": 2199.99,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-7-7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 162
+      },
+      "tier": 82,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-7-9800x3d",
+      "name": "AMD Ryzen 7 9800X3D",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 162
+      },
+      "tier": 92,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 3469.99,
+        "average": 3431.90,
+        "low": 3408.95,
+        "high": 3473.90,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 3469.99,
+            "low": 3347.91,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-9-7900x",
+      "name": "AMD Ryzen 9 7900X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 230
+      },
+      "tier": 80,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 3399.00,
+        "average": 3249.88,
+        "low": 3114.50,
+        "high": 3459.83,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 3399.00,
+            "low": 2829.99,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-ryzen-9-9900x",
+      "name": "AMD Ryzen 9 9900X",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 162
+      },
+      "tier": 86,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-ryzen-9-9950x3d",
+      "name": "AMD Ryzen 9 9950X3D",
+      "brand": "AMD",
+      "category": "processor",
+      "specs": {
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 230
+      },
+      "tier": 98,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i3-10100f",
+      "name": "Intel Core i3-10100F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1200",
+        "cores": 4,
+        "threads": 8,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 90
+      },
+      "tier": 16,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 701.91,
+        "average": 734.05,
+        "low": 685.96,
+        "high": 766.08,
+        "quotes": 3,
+        "sellers": 2,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 701.91,
+            "low": 670,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i5-10400f",
+      "name": "Intel Core i5-10400F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1200",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 134
+      },
+      "tier": 26,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1055.02,
+        "average": 1065.22,
+        "low": 999.82,
+        "high": 1120.41,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1055.02,
+            "low": 899.9,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i5-11400f",
+      "name": "Intel Core i5-11400F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1200",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4",
+        "powerDraw": 154
+      },
+      "tier": 34,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i3-12100f",
+      "name": "Intel Core i3-12100F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 89
+      },
+      "tier": 30,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 699.99,
+        "average": 868.63,
+        "low": 687.18,
+        "high": 965.77,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 699.99,
+            "low": 674.36,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i3-12100",
+      "name": "Intel Core i3-12100",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 89
+      },
+      "tier": 30,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1015.53,
+        "average": 1260.72,
+        "low": 962.24,
+        "high": 1621.10,
+        "quotes": 6,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1015.53,
+            "low": 758.99,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i3-14100",
+      "name": "Intel Core i3-14100",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 110
+      },
+      "tier": 33,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1009.99,
+        "average": 1033.34,
+        "low": 1004.99,
+        "high": 1050.01,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1009.99,
+            "low": 999.99,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i3-14100f",
+      "name": "Intel Core i3-14100F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 110
+      },
+      "tier": 33,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i5-12400f",
+      "name": "Intel Core i5-12400F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 117
+      },
+      "tier": 44,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1099.99,
+        "average": 1102.83,
+        "low": 1087.40,
+        "high": 1116.84,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1099.99,
+            "low": 1074.81,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i5-12400",
+      "name": "Intel Core i5-12400",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 6,
+        "threads": 12,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 117
+      },
+      "tier": 44,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1299.99,
+        "average": 1312.51,
+        "low": 1233.82,
+        "high": 1384.95,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1299.99,
+            "low": 1167.64,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i5-13400f",
+      "name": "Intel Core i5-13400F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 148
+      },
+      "tier": 52,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i5-14400f",
+      "name": "Intel Core i5-14400F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 148
+      },
+      "tier": 54,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1423.32,
+        "average": 1566.39,
+        "low": 1309.32,
+        "high": 1680.38,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1423.32,
+            "low": 1256.23,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i5-14400",
+      "name": "Intel Core i5-14400",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 148
+      },
+      "tier": 54,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 1680.59,
+        "average": 1760.91,
+        "low": 1568.19,
+        "high": 1883.97,
+        "quotes": 6,
+        "sellers": 6,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1680.59,
+            "low": 1523.17,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i5-12600kf",
+      "name": "Intel Core i5-12600KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 150
+      },
+      "tier": 56,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i5-14600kf",
+      "name": "Intel Core i5-14600KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 14,
+        "threads": 20,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 181
+      },
+      "tier": 72,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i5-14600k",
+      "name": "Intel Core i5-14600K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 14,
+        "threads": 20,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 181
+      },
+      "tier": 72,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i7-12700",
+      "name": "Intel Core i7-12700",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 12,
+        "threads": 20,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 180
+      },
+      "tier": 64,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2460.26,
+        "average": 2370.64,
+        "low": 2058.15,
+        "high": 2772.75,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2460.26,
+            "low": 1562.04,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i7-12700f",
+      "name": "Intel Core i7-12700F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 12,
+        "threads": 20,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 180
+      },
+      "tier": 64,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i7-12700k",
+      "name": "Intel Core i7-12700K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 12,
+        "threads": 20,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 190
+      },
+      "tier": 67,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2399.99,
+        "average": 3150.90,
+        "low": 2389.99,
+        "high": 3536.35,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2399.99,
+            "low": 2379.99,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i7-12700kf",
+      "name": "Intel Core i7-12700KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 12,
+        "threads": 20,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 190
+      },
+      "tier": 67,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2199.99,
+        "average": 2117.33,
+        "low": 2026.50,
+        "high": 2249.50,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2199.99,
+            "low": 1853.01,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i7-14700f",
+      "name": "Intel Core i7-14700F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 20,
+        "threads": 28,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 219
+      },
+      "tier": 80,
+      "equivalents": false,
+      "active": true,
+      "price": {
+        "reference": 2999.99,
+        "average": 2798.33,
+        "low": 2647.49,
+        "high": 3050.00,
+        "quotes": 3,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2999.99,
+            "low": 2294.99,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpu-core-i7-14700k",
+      "name": "Intel Core i7-14700K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 20,
+        "threads": 28,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 253
+      },
+      "tier": 83,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i7-14700kf",
+      "name": "Intel Core i7-14700KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 20,
+        "threads": 28,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 253
+      },
+      "tier": 83,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i9-12900k",
+      "name": "Intel Core i9-12900K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 16,
+        "threads": 24,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 241
+      },
+      "tier": 76,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i9-14900k",
+      "name": "Intel Core i9-14900K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 24,
+        "threads": 32,
+        "integratedVideo": true,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 253
+      },
+      "tier": 90,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-i9-14900kf",
+      "name": "Intel Core i9-14900KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 24,
+        "threads": 32,
+        "integratedVideo": false,
+        "memoryType": "DDR4 ou DDR5",
+        "powerDraw": 253
+      },
+      "tier": 90,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-ultra-5-225f",
+      "name": "Intel Core Ultra 5 225F",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 10,
+        "threads": 10,
+        "integratedVideo": false,
+        "memoryType": "DDR5",
+        "powerDraw": 121
+      },
+      "tier": 58,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-ultra-5-245k",
+      "name": "Intel Core Ultra 5 245K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 14,
+        "threads": 14,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 159
+      },
+      "tier": 70,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-ultra-5-245kf",
+      "name": "Intel Core Ultra 5 245KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 14,
+        "threads": 14,
+        "integratedVideo": false,
+        "memoryType": "DDR5",
+        "powerDraw": 159
+      },
+      "tier": 70,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-ultra-7-265k",
+      "name": "Intel Core Ultra 7 265K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 20,
+        "threads": 20,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 250
+      },
+      "tier": 84,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-ultra-7-265kf",
+      "name": "Intel Core Ultra 7 265KF",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 20,
+        "threads": 20,
+        "integratedVideo": false,
+        "memoryType": "DDR5",
+        "powerDraw": 250
+      },
+      "tier": 84,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "cpu-core-ultra-9-285k",
+      "name": "Intel Core Ultra 9 285K",
+      "brand": "Intel",
+      "category": "processor",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 24,
+        "threads": 24,
+        "integratedVideo": true,
+        "memoryType": "DDR5",
+        "powerDraw": 250
+      },
+      "tier": 91,
+      "equivalents": false,
+      "active": true
+    },
+    {
+      "id": "gpu-gtx-1650-4gb",
+      "name": "GeForce GTX 1650 4 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 4,
+        "powerDraw": 75,
+        "recommendedSupply": 300,
+        "interface": "PCIe x16"
+      },
+      "tier": 14,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rtx-3050-6gb",
+      "name": "GeForce RTX 3050 6 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 6,
+        "powerDraw": 70,
+        "recommendedSupply": 300,
+        "interface": "PCIe x16"
+      },
+      "tier": 22,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2155.88,
+        "average": 2198.51,
+        "low": 2015.99,
+        "high": 2296.59,
+        "quotes": 14,
+        "sellers": 11,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2155.88,
+            "low": 1599,
+            "quotes": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-3050-8gb",
+      "name": "GeForce RTX 3050 8 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 130,
+        "recommendedSupply": 550,
+        "interface": "PCIe x16"
+      },
+      "tier": 27,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2942.62,
+        "average": 3016.13,
+        "low": 2763.12,
+        "high": 3195.64,
+        "quotes": 4,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2942.62,
+            "low": 2476.82,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-3060-12gb",
+      "name": "GeForce RTX 3060 12 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 12,
+        "powerDraw": 170,
+        "recommendedSupply": 550,
+        "interface": "PCIe x16"
+      },
+      "tier": 42,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 4099.99,
+        "average": 4420.44,
+        "low": 3899.99,
+        "high": 4388.99,
+        "quotes": 5,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 4099.99,
+            "low": 3599.99,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5050-8gb",
+      "name": "GeForce RTX 5050 8 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 130,
+        "recommendedSupply": 550,
+        "interface": "PCIe x16"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rtx-5060-8gb",
+      "name": "GeForce RTX 5060 8 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 145,
+        "recommendedSupply": 550,
+        "interface": "PCIe x16"
+      },
+      "tier": 55,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 4599.99,
+        "average": 4540.06,
+        "low": 4211.35,
+        "high": 4744.70,
+        "quotes": 26,
+        "sellers": 12,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 4599.99,
+            "low": 3679,
+            "quotes": 26
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5060-ti-8gb",
+      "name": "GeForce RTX 5060 Ti 8 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 180,
+        "recommendedSupply": 600,
+        "interface": "PCIe x16"
+      },
+      "tier": 61,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 4999.99,
+        "average": 5355.79,
+        "low": 4823.63,
+        "high": 5657.00,
+        "quotes": 20,
+        "sellers": 8,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 4999.99,
+            "low": 4449,
+            "quotes": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5060-ti-16gb",
+      "name": "GeForce RTX 5060 Ti 16 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 16,
+        "powerDraw": 180,
+        "recommendedSupply": 600,
+        "interface": "PCIe x16"
+      },
+      "tier": 64,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 7378.38,
+        "average": 7337.31,
+        "low": 6998.42,
+        "high": 7622.92,
+        "quotes": 18,
+        "sellers": 6,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 7378.38,
+            "low": 6269.05,
+            "quotes": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5070-12gb",
+      "name": "GeForce RTX 5070 12 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 12,
+        "powerDraw": 220,
+        "recommendedSupply": 650,
+        "interface": "PCIe x16"
+      },
+      "tier": 76,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 8334.68,
+        "average": 9401.91,
+        "low": 7999.99,
+        "high": 11570.13,
+        "quotes": 25,
+        "sellers": 9,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 8334.68,
+            "low": 7029.05,
+            "quotes": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5070-ti-16gb",
+      "name": "GeForce RTX 5070 Ti 16 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 16,
+        "powerDraw": 300,
+        "recommendedSupply": 750,
+        "interface": "PCIe x16"
+      },
+      "tier": 87,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 13999.99,
+        "average": 14599.94,
+        "low": 11637.49,
+        "high": 16399.99,
+        "quotes": 19,
+        "sellers": 8,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 13999.99,
+            "low": 10474.99,
+            "quotes": 19
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5080-16gb",
+      "name": "GeForce RTX 5080 16 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 16,
+        "powerDraw": 360,
+        "recommendedSupply": 850,
+        "interface": "PCIe x16"
+      },
+      "tier": 94,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 17409.03,
+        "average": 17515.91,
+        "low": 15089.99,
+        "high": 18331.27,
+        "quotes": 16,
+        "sellers": 11,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 17409.03,
+            "low": 13449,
+            "quotes": 16
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu-rtx-5090-32gb",
+      "name": "GeForce RTX 5090 32 GB",
+      "brand": "NVIDIA",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 32,
+        "powerDraw": 575,
+        "recommendedSupply": 1000,
+        "interface": "PCIe x16"
+      },
+      "tier": 100,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rx-6600-8gb",
+      "name": "Radeon RX 6600 8 GB",
+      "brand": "AMD",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 132,
+        "recommendedSupply": 500,
+        "interface": "PCIe x16"
+      },
+      "tier": 36,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rx-7600-8gb",
+      "name": "Radeon RX 7600 8 GB",
+      "brand": "AMD",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 165,
+        "recommendedSupply": 550,
+        "interface": "PCIe x16"
+      },
+      "tier": 44,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rx-9060-xt-8gb",
+      "name": "Radeon RX 9060 XT 8 GB",
+      "brand": "AMD",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 8,
+        "powerDraw": 150,
+        "recommendedSupply": 450,
+        "interface": "PCIe x16"
+      },
+      "tier": 57,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rx-9060-xt-16gb",
+      "name": "Radeon RX 9060 XT 16 GB",
+      "brand": "AMD",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 16,
+        "powerDraw": 160,
+        "recommendedSupply": 450,
+        "interface": "PCIe x16"
+      },
+      "tier": 62,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rx-9070-16gb",
+      "name": "Radeon RX 9070 16 GB",
+      "brand": "AMD",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 16,
+        "powerDraw": 220,
+        "recommendedSupply": 650,
+        "interface": "PCIe x16"
+      },
+      "tier": 80,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "gpu-rx-9070-xt-16gb",
+      "name": "Radeon RX 9070 XT 16 GB",
+      "brand": "AMD",
+      "category": "videoCard",
+      "specs": {
+        "vramGB": 16,
+        "powerDraw": 304,
+        "recommendedSupply": 750,
+        "interface": "PCIe x16"
+      },
+      "tier": 86,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 9044.40,
+        "average": 9450.78,
+        "low": 8946.07,
+        "high": 9427.19,
+        "quotes": 6,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 9044.40,
+            "low": 8012.79,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-notebook-8gb",
+      "name": "Memória DDR4 para notebook 8 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": true,
+        "capacityGB": 8,
+        "modules": 1
+      },
+      "tier": 8,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 518.59,
+        "average": 543.60,
+        "low": 475.92,
+        "high": 614.50,
+        "quotes": 28,
+        "sellers": 18,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 518.59,
+            "low": 390,
+            "quotes": 28
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-notebook-16gb",
+      "name": "Memória DDR4 para notebook 16 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": true,
+        "capacityGB": 16,
+        "modules": 1
+      },
+      "tier": 16,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 929.99,
+        "average": 1001.84,
+        "low": 872.27,
+        "high": 1139.99,
+        "quotes": 21,
+        "sellers": 16,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 929.99,
+            "low": 716.42,
+            "quotes": 21
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-notebook-32gb",
+      "name": "Memória DDR4 para notebook 32 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": true,
+        "capacityGB": 32,
+        "modules": 1
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2194.5,
+        "average": 2186.15,
+        "low": 2026.50,
+        "high": 2354.15,
+        "quotes": 4,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2194.5,
+            "low": 1899,
+            "quotes": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-desktop-8gb",
+      "name": "Memória DDR4 8 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": false,
+        "capacityGB": 8,
+        "modules": 1
+      },
+      "tier": 8,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 599.9,
+        "average": 621.58,
+        "low": 499.32,
+        "high": 674.99,
+        "quotes": 67,
+        "sellers": 28,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 599.9,
+            "low": 388.89,
+            "quotes": 67
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-desktop-16gb",
+      "name": "Memória DDR4 16 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": false,
+        "capacityGB": 16,
+        "modules": 1
+      },
+      "tier": 16,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1099.99,
+        "average": 1190.41,
+        "low": 949.90,
+        "high": 1328.00,
+        "quotes": 57,
+        "sellers": 27,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1099.99,
+            "low": 823.6,
+            "quotes": 57
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-desktop-32gb",
+      "name": "Memória DDR4 32 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": false,
+        "capacityGB": 32,
+        "modules": 1
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2887.76,
+        "average": 2615.11,
+        "low": 2499.99,
+        "high": 2929.41,
+        "quotes": 5,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2887.76,
+            "low": 1829,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-desktop-2x8gb",
+      "name": "Memória DDR4 2x8 GB (kit)",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": false,
+        "capacityGB": 16,
+        "modules": 2
+      },
+      "tier": 16,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1849.90,
+        "average": 1914.17,
+        "low": 1810.99,
+        "high": 2029.99,
+        "quotes": 5,
+        "sellers": 2,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1849.90,
+            "low": 1599.99,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr4-desktop-2x16gb",
+      "name": "Memória DDR4 2x16 GB (kit)",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR4",
+        "notebook": false,
+        "capacityGB": 32,
+        "modules": 2
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "ram-ddr5-notebook-8gb",
+      "name": "Memória DDR5 para notebook 8 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": true,
+        "capacityGB": 8,
+        "modules": 1
+      },
+      "tier": 8,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1299.00,
+        "average": 1400.38,
+        "low": 1252.53,
+        "high": 1479.79,
+        "quotes": 7,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1299.00,
+            "low": 1159,
+            "quotes": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr5-notebook-16gb",
+      "name": "Memória DDR5 para notebook 16 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": true,
+        "capacityGB": 16,
+        "modules": 1
+      },
+      "tier": 16,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2528.00,
+        "average": 2498.72,
+        "low": 2234.40,
+        "high": 2582.49,
+        "quotes": 11,
+        "sellers": 9,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2528.00,
+            "low": 1899.99,
+            "quotes": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr5-notebook-32gb",
+      "name": "Memória DDR5 para notebook 32 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": true,
+        "capacityGB": 32,
+        "modules": 1
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 4999.99,
+        "average": 5041.59,
+        "low": 4428.00,
+        "high": 5229.99,
+        "quotes": 5,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 4999.99,
+            "low": 4199.99,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr5-desktop-8gb",
+      "name": "Memória DDR5 8 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": false,
+        "capacityGB": 8,
+        "modules": 1
+      },
+      "tier": 8,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1412.92,
+        "average": 1552.96,
+        "low": 1358.74,
+        "high": 1681.21,
+        "quotes": 10,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1412.92,
+            "low": 1344.99,
+            "quotes": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr5-desktop-16gb",
+      "name": "Memória DDR5 16 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": false,
+        "capacityGB": 16,
+        "modules": 1
+      },
+      "tier": 16,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2804.99,
+        "average": 2898.67,
+        "low": 2659.99,
+        "high": 3099.99,
+        "quotes": 17,
+        "sellers": 8,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2804.99,
+            "low": 2266.8,
+            "quotes": 17
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr5-desktop-32gb",
+      "name": "Memória DDR5 32 GB",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": false,
+        "capacityGB": 32,
+        "modules": 1
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 5399.99,
+        "average": 5699.52,
+        "low": 4999.99,
+        "high": 5989.99,
+        "quotes": 5,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 5399.99,
+            "low": 4360.73,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "ram-ddr5-desktop-2x16gb",
+      "name": "Memória DDR5 2x16 GB (kit)",
+      "brand": "Várias marcas",
+      "category": "memory",
+      "specs": {
+        "memoryType": "DDR5",
+        "notebook": false,
+        "capacityGB": 32,
+        "modules": 2
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "mb-a520m-ddr4",
+      "name": "Placa-mãe A520M (AM4, DDR4)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM4",
+        "memoryType": "DDR4",
+        "chipset": "A520",
+        "formFactor": "mATX"
+      },
+      "tier": 20,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 439.99,
+        "average": 493.11,
+        "low": 420.95,
+        "high": 512.95,
+        "quotes": 11,
+        "sellers": 7,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 439.99,
+            "low": 394.99,
+            "quotes": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-b550m-ddr4",
+      "name": "Placa-mãe B550M (AM4, DDR4)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM4",
+        "memoryType": "DDR4",
+        "chipset": "B550",
+        "formFactor": "mATX"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 774.95,
+        "average": 801.86,
+        "low": 664.99,
+        "high": 860.17,
+        "quotes": 24,
+        "sellers": 9,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 774.95,
+            "low": 568.9,
+            "quotes": 24
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-b550-ddr4",
+      "name": "Placa-mãe B550 (AM4, DDR4)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM4",
+        "memoryType": "DDR4",
+        "chipset": "B550",
+        "formFactor": "ATX"
+      },
+      "tier": 45,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1380.19,
+        "average": 1385.21,
+        "low": 1199.99,
+        "high": 1599.99,
+        "quotes": 5,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1380.19,
+            "low": 1113.9,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-a620m-ddr5",
+      "name": "Placa-mãe A620M (AM5, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "chipset": "A620",
+        "formFactor": "mATX"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 966.99,
+        "average": 938.29,
+        "low": 907.45,
+        "high": 983.49,
+        "quotes": 3,
+        "sellers": 2,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 966.99,
+            "low": 847.9,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-b650m-ddr5",
+      "name": "Placa-mãe B650M (AM5, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "chipset": "B650",
+        "formFactor": "mATX"
+      },
+      "tier": 60,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 950.90,
+        "average": 991.17,
+        "low": 752.50,
+        "high": 1174.74,
+        "quotes": 22,
+        "sellers": 9,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 950.90,
+            "low": 659.99,
+            "quotes": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-b850m-ddr5",
+      "name": "Placa-mãe B850M (AM5, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "chipset": "B850",
+        "formFactor": "mATX"
+      },
+      "tier": 70,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1476.9,
+        "average": 1441.63,
+        "low": 1049,
+        "high": 1649.90,
+        "quotes": 13,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1476.9,
+            "low": 769.99,
+            "quotes": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-x870-ddr5",
+      "name": "Placa-mãe X870 (AM5, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "chipset": "X870",
+        "formFactor": "ATX"
+      },
+      "tier": 85,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2819.90,
+        "average": 2840.10,
+        "low": 2199.99,
+        "high": 3499.99,
+        "quotes": 13,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2819.90,
+            "low": 1699,
+            "quotes": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-h610m-ddr4",
+      "name": "Placa-mãe H610M (LGA1700, DDR4)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1700",
+        "memoryType": "DDR4",
+        "chipset": "H610",
+        "formFactor": "mATX"
+      },
+      "tier": 30,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 663.2,
+        "average": 673.37,
+        "low": 608.90,
+        "high": 730.56,
+        "quotes": 11,
+        "sellers": 9,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 663.2,
+            "low": 476.92,
+            "quotes": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-h610m-ddr5",
+      "name": "Placa-mãe H610M (LGA1700, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1700",
+        "memoryType": "DDR5",
+        "chipset": "H610",
+        "formFactor": "mATX"
+      },
+      "tier": 32,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "mb-b760m-ddr4",
+      "name": "Placa-mãe B760M (LGA1700, DDR4)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1700",
+        "memoryType": "DDR4",
+        "chipset": "B760",
+        "formFactor": "mATX"
+      },
+      "tier": 50,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 984.45,
+        "average": 955.11,
+        "low": 814.56,
+        "high": 1010.90,
+        "quotes": 8,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 984.45,
+            "low": 749.99,
+            "quotes": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-b760m-ddr5",
+      "name": "Placa-mãe B760M (LGA1700, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1700",
+        "memoryType": "DDR5",
+        "chipset": "B760",
+        "formFactor": "mATX"
+      },
+      "tier": 55,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1373.99,
+        "average": 1295.07,
+        "low": 1033.40,
+        "high": 1499.99,
+        "quotes": 15,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1373.99,
+            "low": 724.74,
+            "quotes": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-b860m-ddr5",
+      "name": "Placa-mãe B860M (LGA1851, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1851",
+        "memoryType": "DDR5",
+        "chipset": "B860",
+        "formFactor": "mATX"
+      },
+      "tier": 60,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1622.48,
+        "average": 1626.10,
+        "low": 1569.36,
+        "high": 1684.44,
+        "quotes": 6,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1622.48,
+            "low": 1024.99,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-h810m-ddr5",
+      "name": "Placa-mãe H810M (LGA1851, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1851",
+        "memoryType": "DDR5",
+        "chipset": "H810",
+        "formFactor": "mATX"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 866.99,
+        "average": 883.88,
+        "low": 840.37,
+        "high": 918.95,
+        "quotes": 3,
+        "sellers": 2,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 866.99,
+            "low": 813.75,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "mb-z890-ddr5",
+      "name": "Placa-mãe Z890 (LGA1851, DDR5)",
+      "brand": "Várias marcas",
+      "category": "motherboard",
+      "specs": {
+        "socket": "LGA1851",
+        "memoryType": "DDR5",
+        "chipset": "Z890",
+        "formFactor": "ATX"
+      },
+      "tier": 85,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 3299.99,
+        "average": 3244.06,
+        "low": 2483.99,
+        "high": 4140.99,
+        "quotes": 11,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 3299.99,
+            "low": 1854.99,
+            "quotes": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-nvme-500",
+      "name": "SSD NVMe 500 GB",
+      "brand": "Várias marcas",
+      "category": "ssd",
+      "specs": {
+        "capacityGB": 500,
+        "interface": "NVMe"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 792.14,
+        "average": 810.69,
+        "low": 720.55,
+        "high": 859.69,
+        "quotes": 22,
+        "sellers": 15,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 792.14,
+            "low": 571.89,
+            "quotes": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-nvme-1tb",
+      "name": "SSD NVMe 1 TB",
+      "brand": "Várias marcas",
+      "category": "ssd",
+      "specs": {
+        "capacityGB": 1000,
+        "interface": "NVMe"
+      },
+      "tier": 60,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1399.99,
+        "average": 1714.28,
+        "low": 1287.49,
+        "high": 2097.49,
+        "quotes": 31,
+        "sellers": 13,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1399.99,
+            "low": 1044.05,
+            "quotes": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-nvme-2tb",
+      "name": "SSD NVMe 2 TB",
+      "brand": "Várias marcas",
+      "category": "ssd",
+      "specs": {
+        "capacityGB": 2000,
+        "interface": "NVMe"
+      },
+      "tier": 80,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 3442.33,
+        "average": 3314.27,
+        "low": 2529.99,
+        "high": 3700.33,
+        "quotes": 12,
+        "sellers": 7,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 3442.33,
+            "low": 2099.9,
+            "quotes": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-sata-240",
+      "name": "SSD SATA 240 GB",
+      "brand": "Várias marcas",
+      "category": "ssd",
+      "specs": {
+        "capacityGB": 240,
+        "interface": "SATA"
+      },
+      "tier": 10,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 315.20,
+        "average": 343.35,
+        "low": 284.99,
+        "high": 378.96,
+        "quotes": 36,
+        "sellers": 21,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 315.20,
+            "low": 214.99,
+            "quotes": 36
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-sata-480",
+      "name": "SSD SATA 480 GB",
+      "brand": "Várias marcas",
+      "category": "ssd",
+      "specs": {
+        "capacityGB": 480,
+        "interface": "SATA"
+      },
+      "tier": 20,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 639.62,
+        "average": 624.04,
+        "low": 507.49,
+        "high": 720.63,
+        "quotes": 27,
+        "sellers": 19,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 639.62,
+            "low": 418.28,
+            "quotes": 27
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-sata-1tb",
+      "name": "SSD SATA 1 TB",
+      "brand": "Várias marcas",
+      "category": "ssd",
+      "specs": {
+        "capacityGB": 960,
+        "interface": "SATA"
+      },
+      "tier": 30,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 1149.99,
+        "average": 1246.64,
+        "low": 1006.45,
+        "high": 1399.50,
+        "quotes": 19,
+        "sellers": 13,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 1149.99,
+            "low": 841.89,
+            "quotes": 19
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-1tb",
+      "name": "HD SATA 3,5\" 1 TB",
+      "brand": "Várias marcas",
+      "category": "hardDrive",
+      "specs": {
+        "capacityGB": 1000,
+        "formFactor": "3,5\"",
+        "interface": "SATA"
+      },
+      "tier": 20,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 849.99,
+        "average": 903.38,
+        "low": 662.15,
+        "high": 1066.99,
+        "quotes": 5,
+        "sellers": 3,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 849.99,
+            "low": 501.49,
+            "quotes": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "hd-2tb",
+      "name": "HD SATA 3,5\" 2 TB",
+      "brand": "Várias marcas",
+      "category": "hardDrive",
+      "specs": {
+        "capacityGB": 2000,
+        "formFactor": "3,5\"",
+        "interface": "SATA"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true
+    },
+    {
+      "id": "hd-4tb",
+      "name": "HD SATA 3,5\" 4 TB",
+      "brand": "Várias marcas",
+      "category": "hardDrive",
+      "specs": {
+        "capacityGB": 4000,
+        "formFactor": "3,5\"",
+        "interface": "SATA"
+      },
+      "tier": 60,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 2171.51,
+        "average": 2061.20,
+        "low": 1870.26,
+        "high": 2307.30,
+        "quotes": 3,
+        "sellers": 2,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 2171.51,
+            "low": 1569,
+            "quotes": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-500w-bronze",
+      "name": "Fonte 500 W 80 Plus Bronze",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 500,
+        "formFactor": "ATX",
+        "certification": "80 Plus Bronze"
+      },
+      "tier": 20,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 262.52,
+        "average": 242.70,
+        "low": 199.47,
+        "high": 275.0,
+        "quotes": 7,
+        "sellers": 7,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 262.52,
+            "low": 176.7,
+            "quotes": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-550w-bronze",
+      "name": "Fonte 550 W 80 Plus Bronze",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 550,
+        "formFactor": "ATX",
+        "certification": "80 Plus Bronze"
+      },
+      "tier": 25,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 384.17,
+        "average": 373.89,
+        "low": 270.22,
+        "high": 458.45,
+        "quotes": 6,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 384.17,
+            "low": 239.99,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-650w-bronze",
+      "name": "Fonte 650 W 80 Plus Bronze",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 650,
+        "formFactor": "ATX",
+        "certification": "80 Plus Bronze"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 307.95,
+        "average": 319.56,
+        "low": 278.72,
+        "high": 342.78,
+        "quotes": 18,
+        "sellers": 7,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 307.95,
+            "low": 236.21,
+            "quotes": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-650w-gold",
+      "name": "Fonte 650 W 80 Plus Gold",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 650,
+        "formFactor": "ATX",
+        "certification": "80 Plus Gold"
+      },
+      "tier": 50,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 459.50,
+        "average": 473.49,
+        "low": 388.46,
+        "high": 559.74,
+        "quotes": 6,
+        "sellers": 6,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 459.50,
+            "low": 349,
+            "quotes": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-750w-bronze",
+      "name": "Fonte 750 W 80 Plus Bronze",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 750,
+        "formFactor": "ATX",
+        "certification": "80 Plus Bronze"
+      },
+      "tier": 55,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 416.50,
+        "average": 393.23,
+        "low": 354.99,
+        "high": 434.56,
+        "quotes": 11,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 416.50,
+            "low": 289.99,
+            "quotes": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-750w-gold",
+      "name": "Fonte 750 W 80 Plus Gold",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 750,
+        "formFactor": "ATX",
+        "certification": "80 Plus Gold"
+      },
+      "tier": 65,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 649.99,
+        "average": 655.13,
+        "low": 598.08,
+        "high": 729.99,
+        "quotes": 9,
+        "sellers": 6,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 649.99,
+            "low": 430.9,
+            "quotes": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-850w-gold",
+      "name": "Fonte 850 W 80 Plus Gold",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 850,
+        "formFactor": "ATX",
+        "certification": "80 Plus Gold"
+      },
+      "tier": 80,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 699.99,
+        "average": 734.37,
+        "low": 606.24,
+        "high": 803.74,
+        "quotes": 22,
+        "sellers": 7,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 699.99,
+            "low": 459.99,
+            "quotes": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "psu-1000w-gold",
+      "name": "Fonte 1000 W 80 Plus Gold",
+      "brand": "Várias marcas",
+      "category": "powerSupply",
+      "specs": {
+        "watts": 1000,
+        "formFactor": "ATX",
+        "certification": "80 Plus Gold"
+      },
+      "tier": 95,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 999.99,
+        "average": 1107.53,
+        "low": 995.46,
+        "high": 1199.99,
+        "quotes": 11,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 999.99,
+            "low": 768.02,
+            "quotes": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "cooler-air",
+      "name": "Air cooler para processador, torre 120 mm",
+      "brand": "Várias marcas",
+      "category": "cooler",
+      "specs": {
+        "coolerType": "Ar"
+      },
+      "tier": 40,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 199.99,
+        "average": 210.10,
+        "low": 186.99,
+        "high": 224.04,
+        "quotes": 17,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 199.99,
+            "low": 149.99,
+            "quotes": 17
+          }
+        ]
+      }
+    },
+    {
+      "id": "cooler-water-240",
+      "name": "Water cooler 240 mm",
+      "brand": "Várias marcas",
+      "category": "cooler",
+      "specs": {
+        "coolerType": "Água, radiador 240 mm"
+      },
+      "tier": 65,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 299.95,
+        "average": 344.24,
+        "low": 221.49,
+        "high": 471.90,
+        "quotes": 18,
+        "sellers": 5,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 299.95,
+            "low": 192.44,
+            "quotes": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "cooler-water-360",
+      "name": "Water cooler 360 mm",
+      "brand": "Várias marcas",
+      "category": "cooler",
+      "specs": {
+        "coolerType": "Água, radiador 360 mm"
+      },
+      "tier": 85,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 439.90,
+        "average": 490.98,
+        "low": 359.99,
+        "high": 573.88,
+        "quotes": 31,
+        "sellers": 6,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 439.90,
+            "low": 249.99,
+            "quotes": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "fan-120",
+      "name": "Ventoinha de gabinete 120 mm",
+      "brand": "Várias marcas",
+      "category": "fan",
+      "specs": {
+        "coolerType": "Ventoinha 120 mm"
+      },
+      "tier": 30,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 39.99,
+        "average": 42.76,
+        "low": 32.46,
+        "high": 51.99,
+        "quotes": 25,
+        "sellers": 7,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 39.99,
+            "low": 19.29,
+            "quotes": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-atx",
+      "name": "Gabinete Mid Tower ATX",
+      "brand": "Várias marcas",
+      "category": "case",
+      "specs": {
+        "formFactor": "ATX"
+      },
+      "tier": 50,
+      "equivalents": true,
+      "active": true,
+      "price": {
+        "reference": 399.99,
+        "average": 404.71,
+        "low": 264.99,
+        "high": 527.49,
+        "quotes": 36,
+        "sellers": 4,
+        "updated": "2026-12-21",
+        "origin": "KaBuM!",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "median": 399.99,
+            "low": 199.99,
+            "quotes": 36
+          }
+        ]
+      }
+    }
+  ]
+}
